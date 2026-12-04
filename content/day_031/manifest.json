@@ -1,0 +1,50 @@
+[
+  {
+    "n": 1,
+    "story_am": "q1_sat_story_am.jpg",
+    "story_pm": "q1_sat_story_pm.jpg",
+    "caption": "🧠 SAT Math Challenge · Systems of equations\n\nIf x = 2y and x + y = 18, what is the value of x?\n\nA) 6   B) 9   C) 12   D) 18\n\n💬 Can you solve it? Comment your answer (A, B, C, D)!\n⏰ Full step-by-step solution in our Stories at 18:00 (Baku time).\n\n#SAT #SATMath #DigitalSAT #SATprep #Desmos #DigiMath"
+  },
+  {
+    "n": 2,
+    "story_am": "q2_sat_story_am.jpg",
+    "story_pm": "q2_sat_story_pm.jpg",
+    "caption": "🧠 SAT Math Challenge · Factoring\n\nWhich expression is equivalent to 3x(x - 4) - 2(x - 4) ?\n\nA) (3x + 2)(x - 4)   B) (3x - 2)(x - 4)   C) 3x² - 14x - 8   D) (3x - 2)(x + 4)\n\n💬 Can you solve it? Comment your answer (A, B, C, D)!\n⏰ Full step-by-step solution in our Stories at 18:00 (Baku time).\n\n#SAT #SATMath #DigitalSAT #SATprep #Desmos #DigiMath"
+  },
+  {
+    "n": 3,
+    "story_am": "q3_sat_story_am.jpg",
+    "story_pm": "q3_sat_story_pm.jpg",
+    "caption": "🧠 SAT Math Challenge · Circles (coordinates)\n\nThe endpoints of a diameter of a circle are (-1, 2) and (5, 10). What are the coordinates of the center of the circle?\n\nA) (2, 6)   B) (3, 4)   C) (4, 8)   D) (6, 12)\n\n💬 Can you solve it? Comment your answer (A, B, C, D)!\n⏰ Full step-by-step solution in our Stories at 18:00 (Baku time).\n\n#SAT #SATMath #DigitalSAT #SATprep #Desmos #DigiMath"
+  },
+  {
+    "n": 4,
+    "story_am": "q4_sat_story_am.jpg",
+    "story_pm": "q4_sat_story_pm.jpg",
+    "caption": "🧠 SAT Math Challenge · Probability\n\nA number is chosen at random from the integers 1 to 20. What is the probability that it is a multiple of 4?\n\nA) 1/5   B) 1/4   C) 1/2   D) 1/10\n\n💬 Can you solve it? Comment your answer (A, B, C, D)!\n⏰ Full step-by-step solution in our Stories at 18:00 (Baku time).\n\n#SAT #SATMath #DigitalSAT #SATprep #Desmos #DigiMath"
+  },
+  {
+    "n": 5,
+    "story_am": "q5_dim_story_am.jpg",
+    "story_pm": "q5_dim_story_pm.jpg",
+    "caption": "🧠 DİM Math Challenge · Absolute value\n\nCalculate the value of the expression |-5| + |-7| - 9.\n\nA) 6   B) 7   C) 5   D) 3   E) 4\n📚 Source: DİM 9th-grade exam, 2020 · 18 June\n\n💬 Can you solve it? Comment your answer (A, B, C, D, E)!\n⏰ Full step-by-step solution in our Stories at 18:00 (Baku time).\n\n#DİM #buraxılış #9cusinif #riyaziyyat #DigiMath"
+  },
+  {
+    "n": 6,
+    "story_am": "q6_dim_story_am.jpg",
+    "story_pm": "q6_dim_story_pm.jpg",
+    "caption": "🧠 DİM Math Challenge · Integers\n\nIf a - b = 5 and a takes integer values in the interval [7; 11), find the sum of all values b can take.\n\nA) 16   B) 14   C) 20   D) 18   E) 22\n📚 Source: DİM 9th-grade exam, 2020 · 10 June\n\n💬 Can you solve it? Comment your answer (A, B, C, D, E)!\n⏰ Full step-by-step solution in our Stories at 18:00 (Baku time).\n\n#DİM #buraxılış #9cusinif #riyaziyyat #DigiMath"
+  },
+  {
+    "n": 7,
+    "story_am": "q7_dim_story_am.jpg",
+    "story_pm": "q7_dim_story_pm.jpg",
+    "caption": "🧠 DİM Math Challenge · Polygons\n\nHow many sides does a convex polygon have if the sum of its interior angles is 1800°?\n\nA) 6   B) 8   C) 10   D) 14   E) 12\n📚 Source: DİM 9th-grade exam, 2025 · 20 April\n\n💬 Can you solve it? Comment your answer (A, B, C, D, E)!\n⏰ Full step-by-step solution in our Stories at 18:00 (Baku time).\n\n#DİM #buraxılış #9cusinif #riyaziyyat #DigiMath"
+  },
+  {
+    "n": 8,
+    "story_am": "q8_dim_story_am.jpg",
+    "story_pm": "q8_dim_story_pm.jpg",
+    "caption": "🧠 DİM Math Challenge · Right triangles\n\nIn a right triangle, one of the acute angles is 40°. Find the other acute angle.\n\nA) 40°   B) 60°   C) 30°   D) 45°   E) 50°\n📚 Source: DİM 9th-grade exam, 2023 · 16 April\n\n💬 Can you solve it? Comment your answer (A, B, C, D, E)!\n⏰ Full step-by-step solution in our Stories at 18:00 (Baku time).\n\n#DİM #buraxılış #9cusinif #riyaziyyat #DigiMath"
+  }
+]

@@ -1,0 +1,926 @@
+[
+  {
+    "day": 36,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear equations",
+    "question": "If 9 - 2x = 3x - 6, what is the value of x?",
+    "options": {
+      "A": "1",
+      "B": "3",
+      "C": "5",
+      "D": "-3"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 36,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Quadratic equations",
+    "question": "What is the solution of the equation x² = 6x - 9 ?",
+    "options": {
+      "A": "-3",
+      "B": "3",
+      "C": "6",
+      "D": "9"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 36,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Angles",
+    "question": "Two vertical angles measure (5x - 10)° and (3x + 30)°. What is the measure of each angle?",
+    "options": {
+      "A": "20°",
+      "B": "70°",
+      "C": "90°",
+      "D": "110°"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 36,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Percentages",
+    "question": "48 is 60% of what number?",
+    "options": {
+      "A": "28.8",
+      "B": "72",
+      "C": "80",
+      "D": "108"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 36,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "GCD and LCM",
+    "question": "Find the remainder when GCD(74, 102) · LCM(74, 102) is divided by 5.",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 23 April (book: Ch.1 No.22)"
+  },
+  {
+    "day": 36,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Two-digit numbers",
+    "question": "Find the two-digit number \\overline{ab} if \\overline{ab} + \\overline{ba} = 88(a - b).",
+    "options": {
+      "A": "71",
+      "B": "97",
+      "C": "37",
+      "D": "42",
+      "E": "59"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 17 April (book: Ch.1 No.19)"
+  },
+  {
+    "day": 36,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Area",
+    "question": "Point D lies on side AB of triangle ABC. If S_{ABC} = 68 cm² and S_{CDB} = 24 cm², find S_{ADC}.",
+    "options": {
+      "A": "44 cm²",
+      "B": "34 cm²",
+      "C": "54 cm²",
+      "D": "92 cm²",
+      "E": "46 cm²"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 21 April (book: Ch.19 No.9)"
+  },
+  {
+    "day": 36,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Rhombus",
+    "question": "The product of the diagonals of a rhombus is 42. Find the area of the rhombus.",
+    "options": {
+      "A": "12",
+      "B": "24",
+      "C": "15",
+      "D": "21",
+      "E": "14"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 30 April (book: Ch.18 No.26)"
+  },
+  {
+    "day": 37,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear inequalities",
+    "question": "What is the least integer that satisfies the inequality 3(x - 2) \\geq x + 4 ?",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "6"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 37,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Exponential growth",
+    "question": "1,000 dollars is invested at 6% interest compounded annually. What is the value of the investment after 2 years, in dollars?",
+    "options": {
+      "A": "1060.00",
+      "B": "1120.00",
+      "C": "1123.60",
+      "D": "1200.00"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 37,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Triangles",
+    "question": "The base angles of an isosceles triangle each measure 65°. What is the measure of the vertex angle?",
+    "options": {
+      "A": "50°",
+      "B": "65°",
+      "C": "115°",
+      "D": "130°"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 37,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Statistics (mean)",
+    "question": "A student's mean score on 5 tests is 82. What score on the 6th test would make the mean of all 6 tests equal to 84?",
+    "options": {
+      "A": "84",
+      "B": "86",
+      "C": "90",
+      "D": "94"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 37,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Natural numbers",
+    "question": "Let a, b be natural numbers and (a - b)(a + b) = 23. Find the product ab.",
+    "options": {
+      "A": "121",
+      "B": "133",
+      "C": "144",
+      "D": "122",
+      "E": "132"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 9 April (book: Ch.1 No.29)"
+  },
+  {
+    "day": 37,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "GCD and LCM",
+    "question": "Find the value of (LCM(60, 80))/(GCD(60, 80)).",
+    "options": {
+      "A": "24",
+      "B": "3/4",
+      "C": "10",
+      "D": "4/3",
+      "E": "12"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 17 March (book: Ch.1 No.37)"
+  },
+  {
+    "day": 37,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Segments",
+    "question": "Point C lies on segment AB. If AC = 7 cm and CB = 14 cm, find AB.",
+    "options": {
+      "A": "21 cm",
+      "B": "16 cm",
+      "C": "28 cm",
+      "D": "25 cm",
+      "E": "19 cm"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2026 · 5 April (book: Ch.15 No.20)"
+  },
+  {
+    "day": 37,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Volume",
+    "question": "If both base edges of a rectangular parallelepiped are increased 6 times and its height is decreased 4 times, how does its volume change?",
+    "options": {
+      "A": "Increases 9 times",
+      "B": "Increases 36 times",
+      "C": "Decreases 9 times",
+      "D": "Decreases 16 times",
+      "E": "Increases 16 times"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 30 April (book: Ch.22 No.12)"
+  },
+  {
+    "day": 38,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Systems of equations",
+    "question": "If y = 3x - 2 and y = x + 4, what is the value of y?",
+    "options": {
+      "A": "7",
+      "B": "3",
+      "C": "5",
+      "D": "9"
+    },
+    "correct": "A",
+    "desmos_used": true,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 38,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Rational expressions",
+    "question": "For x ≠ 3, which expression is equivalent to (x² - 9)/(x - 3) ?",
+    "options": {
+      "A": "x - 3",
+      "B": "x + 3",
+      "C": "x² - 3",
+      "D": "x - 9"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 38,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Circles",
+    "question": "A circle has an area of 49π. What is its circumference?",
+    "options": {
+      "A": "7π",
+      "B": "14π",
+      "C": "49π",
+      "D": "98π"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 38,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Probability",
+    "question": "The probability of rain tomorrow is 0.35. What is the probability that it will NOT rain tomorrow?",
+    "options": {
+      "A": "0.35",
+      "B": "0.65",
+      "C": "0.5",
+      "D": "1.35"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 38,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Two-digit numbers",
+    "question": "If \\overline{ab} - \\overline{ba} = 9 (both two-digit numbers), find the sum of the largest and smallest possible values of \\overline{ab}.",
+    "options": {
+      "A": "102",
+      "B": "101",
+      "C": "119",
+      "D": "103",
+      "E": "99"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2020 · 18 June (book: Ch.1 No.6)"
+  },
+  {
+    "day": 38,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Natural numbers",
+    "question": "Using each of the digits 8, 3, 4, 9, 2, 1 exactly once, write the largest and the smallest six-digit numbers. Find their sum.",
+    "options": {
+      "A": "1203450",
+      "B": "1107810",
+      "C": "1107880",
+      "D": "1302345",
+      "E": "1234578"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 23 April (book: Ch.1 No.21)"
+  },
+  {
+    "day": 38,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Surface area",
+    "question": "Find the surface area of a rectangular prism whose edges are 3 cm, 5 cm and 8 cm.",
+    "options": {
+      "A": "158 cm²",
+      "B": "170 cm²",
+      "C": "79 cm²",
+      "D": "237 cm²",
+      "E": "85 cm²"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2025 · 27 April (book: Ch.22 No.18)"
+  },
+  {
+    "day": 38,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Square",
+    "question": "Find the perimeter of a square whose side is 12 cm.",
+    "options": {
+      "A": "24 cm",
+      "B": "46 cm",
+      "C": "34 cm",
+      "D": "48 cm",
+      "E": "36 cm"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2025 · 13 April (book: Ch.18 No.32)"
+  },
+  {
+    "day": 39,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear equations (graphs)",
+    "question": "A line with a slope of 3 passes through the point (2, 7). What is the y-intercept of the line?",
+    "options": {
+      "A": "3",
+      "B": "-1",
+      "C": "1",
+      "D": "7"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 39,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Nonlinear systems",
+    "question": "How many solutions does the system y = x² and y = 4 have?",
+    "options": {
+      "A": "0",
+      "B": "1",
+      "C": "2",
+      "D": "4"
+    },
+    "correct": "C",
+    "desmos_used": true,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 39,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Circles (angles)",
+    "question": "A central angle of a circle measures 100°. What is the measure of an inscribed angle that intercepts the same arc?",
+    "options": {
+      "A": "100°",
+      "B": "200°",
+      "C": "50°",
+      "D": "25°"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 39,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Proportions",
+    "question": "5 workers can finish a job in 12 days. At the same rate, how many days would 6 workers need?",
+    "options": {
+      "A": "10",
+      "B": "14.4",
+      "C": "12",
+      "D": "8"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 39,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Powers",
+    "question": "If a = 3² and b = 5², find b - a.",
+    "options": {
+      "A": "9",
+      "B": "20",
+      "C": "16",
+      "D": "25",
+      "E": "55"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 1 May (book: Ch.1 No.25)"
+  },
+  {
+    "day": 39,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "GCD",
+    "question": "If n is a two-digit natural number and GCD(n, 20) = 20, how many values can n take?",
+    "options": {
+      "A": "3",
+      "B": "4",
+      "C": "5",
+      "D": "7",
+      "E": "6"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2020 · 10 June (book: Ch.1 No.3)"
+  },
+  {
+    "day": 39,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Cube",
+    "question": "How many edges does a cube have?",
+    "options": {
+      "A": "6",
+      "B": "16",
+      "C": "8",
+      "D": "10",
+      "E": "12"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2026 · 5 April (book: Ch.22 No.19)"
+  },
+  {
+    "day": 39,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Area",
+    "question": "In square ABCD with side 10 cm, points M and N are the midpoints of sides BC and CD. Find the area of quadrilateral AMCN.",
+    "options": {
+      "A": "50 cm²",
+      "B": "75 cm²",
+      "C": "90 cm²",
+      "D": "40 cm²",
+      "E": "45 cm²"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2025 · 27 April (book: Ch.19 No.12)"
+  },
+  {
+    "day": 40,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear functions",
+    "question": "A hotel charges 80 dollars per night plus a one-time fee of 25 dollars. A guest paid 425 dollars. How many nights did the guest stay?",
+    "options": {
+      "A": "4",
+      "B": "5",
+      "C": "6",
+      "D": "7"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 40,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Quadratic functions",
+    "question": "What are the coordinates of the vertex of the graph of y = 2(x - 1)² + 5 ?",
+    "options": {
+      "A": "(1, 5)",
+      "B": "(-1, 5)",
+      "C": "(5, 1)",
+      "D": "(2, 5)"
+    },
+    "correct": "A",
+    "desmos_used": true,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 40,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Volume",
+    "question": "What is the volume of a rectangular prism with dimensions 4, 5 and 6?",
+    "options": {
+      "A": "240",
+      "B": "15",
+      "C": "60",
+      "D": "120"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 40,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Percentages",
+    "question": "20% of the 340 students in a school walk to school. How many students do NOT walk to school?",
+    "options": {
+      "A": "68",
+      "B": "272",
+      "C": "320",
+      "D": "340"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 40,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Word problems",
+    "question": "There are 20 steps between two neighbouring floors. How many steps are there between the 1st and the 8th floor?",
+    "options": {
+      "A": "120",
+      "B": "130",
+      "C": "140",
+      "D": "150",
+      "E": "160"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 9 April (book: Ch.1 No.30)"
+  },
+  {
+    "day": 40,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Natural numbers",
+    "question": "Find the value of the expression \\overline{aaaaaa} : \\overline{aa}.",
+    "options": {
+      "A": "11001",
+      "B": "10111",
+      "C": "111",
+      "D": "10101",
+      "E": "11110"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2020 · 10 June (book: Ch.1 No.2)"
+  },
+  {
+    "day": 40,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Coordinates",
+    "question": "The vertices A(4; 1), C(2; -1) and D(2; 1) of square ABCD are given. Find the coordinates of vertex B.",
+    "options": {
+      "A": "(4; -1)",
+      "B": "(-1; 4)",
+      "C": "(-1; -4)",
+      "D": "(-4; -1)",
+      "E": "(4; 1)"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2026 · 12 April (book: Ch.21 No.20)"
+  },
+  {
+    "day": 40,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Coordinates",
+    "question": "Square ABCD has vertices A(-2; 3), B(4; 3) and C(4; -3). Find the coordinates of point D.",
+    "options": {
+      "A": "(2; 3)",
+      "B": "(-2; 3)",
+      "C": "(2; -3)",
+      "D": "(-3; 2)",
+      "E": "(-2; -3)"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 7 April (book: Ch.21 No.13)"
+  },
+  {
+    "day": 41,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Absolute value",
+    "question": "What is the sum of all solutions of the equation |x - 4| = 9 ?",
+    "options": {
+      "A": "13",
+      "B": "18",
+      "C": "-5",
+      "D": "8"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 41,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Polynomials",
+    "question": "If (x - 3) is a factor of x² + kx - 12, what is the value of k?",
+    "options": {
+      "A": "-1",
+      "B": "4",
+      "C": "-4",
+      "D": "1"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 41,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Trigonometry",
+    "question": "In right triangle ABC, the hypotenuse is 20 and the side adjacent to angle A is 10. What is the measure of angle A?",
+    "options": {
+      "A": "30°",
+      "B": "60°",
+      "C": "45°",
+      "D": "90°"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 41,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Linear models",
+    "question": "A model predicts y = 2.5x + 10. What value of y does the model predict when x = 8?",
+    "options": {
+      "A": "35",
+      "B": "20",
+      "C": "25",
+      "D": "30"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 41,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Divisibility",
+    "question": "Which of the following numbers is divisible by both 2 and 3?",
+    "options": {
+      "A": "1346",
+      "B": "2356",
+      "C": "2788",
+      "D": "3972",
+      "E": "4732"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2021 · 9 June (book: Ch.1 No.9)"
+  },
+  {
+    "day": 41,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "GCD and LCM",
+    "question": "Find (LCM(54, 96))/(GCD(54, 96)).",
+    "options": {
+      "A": "125",
+      "B": "244",
+      "C": "165",
+      "D": "144",
+      "E": "204"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 16 April (book: Ch.1 No.32)"
+  },
+  {
+    "day": 41,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Symmetry",
+    "question": "Find the coordinates of the point symmetric to M(-3; 5) with respect to the x-axis.",
+    "options": {
+      "A": "(-5; 3)",
+      "B": "(3; -5)",
+      "C": "(-3; -5)",
+      "D": "(5; -3)",
+      "E": "(3; 5)"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 7 April (book: Ch.21 No.12)"
+  },
+  {
+    "day": 41,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Circle equation",
+    "question": "Find the intersection points of the circle (x - 4)² + y² = 52 with the y-axis.",
+    "options": {
+      "A": "(6; 0), (-6; 0)",
+      "B": "(0; 2), (0; -2)",
+      "C": "(0; 6), (0; -6)",
+      "D": "(4; 0), (-4; 0)",
+      "E": "(0; 4), (0; -4)"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2025 · 20 April (book: Ch.21 No.17)"
+  },
+  {
+    "day": 42,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Interpreting linear models",
+    "question": "The gallons of fuel G left in a tank after t hours is G = 60 - 4t. What does 4 represent?",
+    "options": {
+      "A": "Tank empties in 4 hours",
+      "B": "4 gallons used per hour",
+      "C": "60 gallons used per hour",
+      "D": "Tank starts with 4 gallons"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 42,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Exponents",
+    "question": "What is the value of 2^(-3) ?",
+    "options": {
+      "A": "-8",
+      "B": "-6",
+      "C": "1/8",
+      "D": "1/6"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 42,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Area",
+    "question": "A circle is inscribed in a square with side length 10. What is the area of the circle?",
+    "options": {
+      "A": "10π",
+      "B": "25π",
+      "C": "50π",
+      "D": "100π"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 42,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Statistics (median)",
+    "question": "The value 15 is added to the data set 4, 6, 9, 11. What is the median of the new data set?",
+    "options": {
+      "A": "7.5",
+      "B": "9",
+      "C": "10",
+      "D": "11"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 42,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Remainders",
+    "question": "If a natural number y is divided by 5, the remainder is 2. Find the remainder when y² + 3y + 9 is divided by 5.",
+    "options": {
+      "A": "2",
+      "B": "1",
+      "C": "4",
+      "D": "3",
+      "E": "0"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2020 · 10 June (book: Ch.1 No.1)"
+  },
+  {
+    "day": 42,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Natural numbers",
+    "question": "How many odd numbers are there in the list 37, 46, 76, 89, 103, 128, 147?",
+    "options": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4",
+      "E": "5"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2021 · 9 June (book: Ch.1 No.10)"
+  },
+  {
+    "day": 42,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Triangles",
+    "question": "The exterior angles of a triangle are in the ratio 3 : 4 : 5. Find its largest interior angle.",
+    "options": {
+      "A": "70°",
+      "B": "40°",
+      "C": "50°",
+      "D": "90°",
+      "E": "80°"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2020 · 18 June (book: Ch.17 No.7)"
+  },
+  {
+    "day": 42,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Symmetry",
+    "question": "Points A(a; 2) and B(0; b) are symmetric with respect to the point C(1; 0). Find a and b.",
+    "options": {
+      "A": "a = 1, b = -1",
+      "B": "a = 3, b = 2",
+      "C": "a = 0, b = 0",
+      "D": "a = -3, b = 3",
+      "E": "a = 2, b = -2"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 21 April (book: Ch.21 No.14)"
+  }
+]

@@ -1,0 +1,926 @@
+[
+  {
+    "day": 50,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear equations",
+    "question": "If (x + 4)/(3) = 5, what is the value of x?",
+    "options": {
+      "A": "9",
+      "B": "11",
+      "C": "15",
+      "D": "19"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 50,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Quadratic equations",
+    "question": "What is the product of the solutions of the equation x² - 9x + 20 = 0 ?",
+    "options": {
+      "A": "9",
+      "B": "20",
+      "C": "-9",
+      "D": "-20"
+    },
+    "correct": "B",
+    "desmos_used": true,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 50,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Polygons",
+    "question": "Three angles of a quadrilateral measure 80°, 95° and 110°. What is the measure of the fourth angle?",
+    "options": {
+      "A": "65°",
+      "B": "75°",
+      "C": "85°",
+      "D": "95°"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 50,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Percentages",
+    "question": "What is 15% of 360?",
+    "options": {
+      "A": "24",
+      "B": "36",
+      "C": "54",
+      "D": "60"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 50,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Linear equations",
+    "question": "Solve the equation 4 + (1 - 3x)/(5) = -(x - 5)/(2).",
+    "options": {
+      "A": "17",
+      "B": "-16",
+      "C": "-17",
+      "D": "16",
+      "E": "7"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 17 March (book: Ch.9 No.30)"
+  },
+  {
+    "day": 50,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Equations",
+    "question": "Find the number which is 10 greater than the root of the equation (15 + x)/(4) = 5.",
+    "options": {
+      "A": "15",
+      "B": "8",
+      "C": "21",
+      "D": "24",
+      "E": "5"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 9 April (book: Ch.9 No.25)"
+  },
+  {
+    "day": 50,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Similarity",
+    "question": "In trapezoid ABCD (BC ∥ AD), BC = 8, AD = 32 and ∠BAC = ∠ADC. Find the length of AC.",
+    "options": {
+      "A": "12",
+      "B": "13",
+      "C": "14",
+      "D": "15",
+      "E": "16"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 16 April (book: Ch.20 No.11)"
+  },
+  {
+    "day": 50,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Polygons",
+    "question": "Based on the figure (∠A = ∠B = ∠C = 90°), find the perimeter of the shape.",
+    "options": {
+      "A": "32",
+      "B": "58",
+      "C": "42",
+      "D": "18",
+      "E": "22"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 23 April (book: Ch.18 No.17)"
+  },
+  {
+    "day": 51,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear inequalities",
+    "question": "If 6 - 4x ≤ -10, what is the least possible value of x?",
+    "options": {
+      "A": "2",
+      "B": "3",
+      "C": "4",
+      "D": "-4"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 51,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Exponential decay",
+    "question": "A car worth 30,000 dollars loses 20% of its value each year. What is it worth after 2 years, in dollars?",
+    "options": {
+      "A": "18,000",
+      "B": "19,200",
+      "C": "24,000",
+      "D": "12,000"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 51,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Special right triangles",
+    "question": "In a 30°-60°-90° triangle, the shorter leg has length 4. What is the length of the hypotenuse?",
+    "options": {
+      "A": "4√3",
+      "B": "8",
+      "C": "4√2",
+      "D": "6"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 51,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Statistics (mean)",
+    "question": "What is the mean of the data set 10, 12, 15, 18, 20 ?",
+    "options": {
+      "A": "12",
+      "B": "15",
+      "C": "16",
+      "D": "18"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 51,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Linear equations",
+    "question": "Solve the equation 0.5(x + 3) = 0.8(10 - x).",
+    "options": {
+      "A": "5",
+      "B": "8",
+      "C": "3",
+      "D": "12",
+      "E": "7"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 30 April (book: Ch.9 No.28)"
+  },
+  {
+    "day": 51,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Algebraic expressions",
+    "question": "If x = -2, find the value of the expression -1.5x\\left(-x/3 - 2\\right).",
+    "options": {
+      "A": "-4.5",
+      "B": "4.5",
+      "C": "6",
+      "D": "-3.5",
+      "E": "-4"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2026 · 12 April (book: Ch.5 No.16)"
+  },
+  {
+    "day": 51,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Similarity",
+    "question": "Segments AB and CD intersect at point M. If ∠A = ∠C, DM = 9, AM = 6 and MC = 10, find MB.",
+    "options": {
+      "A": "10",
+      "B": "20",
+      "C": "21",
+      "D": "17",
+      "E": "15"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 23 April (book: Ch.20 No.8)"
+  },
+  {
+    "day": 51,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Area",
+    "question": "In triangle ABC, BD ⊥ AC, point K lies on BD, AC = 10 and BK = 5. Find the area of the shaded region.",
+    "options": {
+      "A": "35",
+      "B": "25",
+      "C": "26",
+      "D": "46",
+      "E": "12"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 16 April (book: Ch.19 No.5)"
+  },
+  {
+    "day": 52,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Systems of equations",
+    "question": "If x + 3y = 14 and x - y = 2, what is the value of x?",
+    "options": {
+      "A": "3",
+      "B": "5",
+      "C": "8",
+      "D": "11"
+    },
+    "correct": "B",
+    "desmos_used": true,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 52,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Equivalent expressions",
+    "question": "Which expression is equivalent to (x - 6)² ?",
+    "options": {
+      "A": "x² - 36",
+      "B": "x² + 36",
+      "C": "x² - 12x + 36",
+      "D": "x² - 6x + 36"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 52,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Circles (area)",
+    "question": "What is the area of a semicircle with radius 4?",
+    "options": {
+      "A": "4π",
+      "B": "16π",
+      "C": "8π",
+      "D": "32π"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 52,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Probability",
+    "question": "A spinner has 8 equal sections numbered 1 to 8. What is the probability of landing on an even number greater than 4?",
+    "options": {
+      "A": "1/4",
+      "B": "1/8",
+      "C": "3/8",
+      "D": "1/2"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 52,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Rational fractions",
+    "question": "For how many natural values of n is the fraction (n² - 5)/(n - 2) a natural number?",
+    "options": {
+      "A": "4",
+      "B": "2",
+      "C": "5",
+      "D": "1",
+      "E": "3"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2020 · 18 June (book: Ch.7 No.1)"
+  },
+  {
+    "day": 52,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Word problems",
+    "question": "Two books cost 78 manats in total. One of the books costs 5 times as much as the other. Find the price of the cheaper book.",
+    "options": {
+      "A": "13 manats",
+      "B": "24 manats",
+      "C": "26 manats",
+      "D": "10 manats",
+      "E": "12 manats"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 7 April (book: Ch.9 No.34)"
+  },
+  {
+    "day": 52,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Triangles",
+    "question": "In the figure, BC = DC, ∠ABD = 27° and ∠C = 46°. Find x.",
+    "options": {
+      "A": "14°",
+      "B": "36°",
+      "C": "28°",
+      "D": "42°",
+      "E": "40°"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 9 April (book: Ch.17 No.22)"
+  },
+  {
+    "day": 52,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Volume",
+    "question": "The net in the figure is folded along the dashed lines to form a rectangular box. Find the volume of the box.",
+    "options": {
+      "A": "26 cm³",
+      "B": "30 cm³",
+      "C": "80 cm³",
+      "D": "60 cm³",
+      "E": "50 cm³"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 17 March (book: Ch.22 No.13)"
+  },
+  {
+    "day": 53,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear equations (graphs)",
+    "question": "A line passes through the points (0, -2) and (4, 6). Which equation represents the line?",
+    "options": {
+      "A": "y = 2x - 2",
+      "B": "y = -2x + 2",
+      "C": "y = 1/2x - 2",
+      "D": "y = 2x + 2"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 53,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Rational equations",
+    "question": "If 2/x + 3/x = 1, what is the value of x?",
+    "options": {
+      "A": "1",
+      "B": "5",
+      "C": "6",
+      "D": "2.5"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 53,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Trigonometric ratios",
+    "question": "In right triangle ABC, angle C is a right angle and tan A = 3/4. What is the value of cos A?",
+    "options": {
+      "A": "3/5",
+      "B": "4/5",
+      "C": "3/4",
+      "D": "5/4"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 53,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Ratios",
+    "question": "The ratio of girls to boys in a club is 4 : 3. There are 21 boys. How many girls are in the club?",
+    "options": {
+      "A": "24",
+      "B": "28",
+      "C": "30",
+      "D": "49"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 53,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Monomials",
+    "question": "In the monomial 4.5ab^m c^n, the degree is twice the coefficient. If m² - n² = 32, find m - n.",
+    "options": {
+      "A": "10",
+      "B": "5",
+      "C": "4",
+      "D": "9",
+      "E": "1"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 30 April (book: Ch.5 No.13)"
+  },
+  {
+    "day": 53,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Word problems",
+    "question": "The product of two consecutive integers is 34 less than the product of the next two consecutive integers. Find the smaller integer.",
+    "options": {
+      "A": "6",
+      "B": "10",
+      "C": "9",
+      "D": "11",
+      "E": "7"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 7 April (book: Ch.9 No.33)"
+  },
+  {
+    "day": 53,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Circles",
+    "question": "Find the radius of a circle whose circumference is 32π cm.",
+    "options": {
+      "A": "4 cm",
+      "B": "18 cm",
+      "C": "12 cm",
+      "D": "16 cm",
+      "E": "8 cm"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2026 · 12 April (book: Ch.16 No.27)"
+  },
+  {
+    "day": 53,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Similarity",
+    "question": "In trapezoid ABCD (BC ∥ AD), ∠ACD = ∠ABC, AD = 15 cm and BC = 10 cm. Find the length of diagonal AC.",
+    "options": {
+      "A": "5√6 cm",
+      "B": "6√5 cm",
+      "C": "4√5 cm",
+      "D": "5√10 cm",
+      "E": "8√5 cm"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2021 · 17 June (book: Ch.20 No.7)"
+  },
+  {
+    "day": 54,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear models",
+    "question": "A 30 cm candle burns down 2 cm every hour. After how many hours will the candle be 12 cm tall?",
+    "options": {
+      "A": "6",
+      "B": "12",
+      "C": "15",
+      "D": "9"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 54,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Quadratic functions",
+    "question": "What are the coordinates of the vertex of the graph of y = x² - 4x + 1 ?",
+    "options": {
+      "A": "(2, -3)",
+      "B": "(-2, 13)",
+      "C": "(4, 1)",
+      "D": "(2, 1)"
+    },
+    "correct": "A",
+    "desmos_used": true,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 54,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Volume",
+    "question": "A right circular cylinder has a radius of 3 and a height of 10. What is its volume?",
+    "options": {
+      "A": "30π",
+      "B": "60π",
+      "C": "90π",
+      "D": "300π"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 54,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Percentages",
+    "question": "A TV costs 600 dollars before a 15% sales tax. What is the total price including tax, in dollars?",
+    "options": {
+      "A": "615",
+      "B": "660",
+      "C": "690",
+      "D": "700"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 54,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Motion problems",
+    "question": "A motorboat travels downstream at 20.4 km/h and upstream at 15.6 km/h. Find the speed of the current.",
+    "options": {
+      "A": "1.2 km/h",
+      "B": "4 km/h",
+      "C": "2 km/h",
+      "D": "3.6 km/h",
+      "E": "2.4 km/h"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 21 April (book: Ch.9 No.35)"
+  },
+  {
+    "day": 54,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Rational fractions",
+    "question": "For which values of x is the fraction (x + 3)/(x² - 7x) undefined?",
+    "options": {
+      "A": "2 and 4",
+      "B": "4 and 7",
+      "C": "0 and 4",
+      "D": "0 and 7",
+      "E": "2 and 7"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2021 · 9 June (book: Ch.7 No.3)"
+  },
+  {
+    "day": 54,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Angles",
+    "question": "In the figure, x - \\alpha = 120°, x - \\beta = 110° and x - \\delta = 100°. Find x.",
+    "options": {
+      "A": "180°",
+      "B": "165°",
+      "C": "155°",
+      "D": "135°",
+      "E": "145°"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 9 April (book: Ch.17 No.21)"
+  },
+  {
+    "day": 54,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Similarity",
+    "question": "In the triangle, MN ∥ AC, BN = 6, MN = 4 and NC = 18. Find x = AC.",
+    "options": {
+      "A": "16",
+      "B": "6",
+      "C": "8",
+      "D": "10",
+      "E": "12"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 1 May (book: Ch.20 No.9)"
+  },
+  {
+    "day": 55,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear functions",
+    "question": "The function f is defined by f(x) = x/2 + 7. What is the value of f(10)?",
+    "options": {
+      "A": "5",
+      "B": "10",
+      "C": "12",
+      "D": "17"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 55,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Exponents",
+    "question": "Which expression is equivalent to (2x³)² ?",
+    "options": {
+      "A": "2x^6",
+      "B": "4x⁵",
+      "C": "4x^6",
+      "D": "2x^9"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 55,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Coordinate geometry",
+    "question": "What is the midpoint of the segment with endpoints (2, -4) and (8, 6)?",
+    "options": {
+      "A": "(5, 1)",
+      "B": "(3, 5)",
+      "C": "(10, 2)",
+      "D": "(6, 10)"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 55,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Unit conversion",
+    "question": "A train travels at 90 kilometers per hour. What is its speed in meters per second?",
+    "options": {
+      "A": "15",
+      "B": "32.4",
+      "C": "1.5",
+      "D": "25"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 55,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Quadratic equations",
+    "question": "How many real roots does the equation x² + 6x + 12 = 0 have?",
+    "options": {
+      "A": "3",
+      "B": "No real roots",
+      "C": "Infinitely many",
+      "D": "2",
+      "E": "1"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2024 · 17 March (book: Ch.9 No.31)"
+  },
+  {
+    "day": 55,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Rational fractions",
+    "question": "Simplify the expression (5abc)/(10a²c).",
+    "options": {
+      "A": "b/2a",
+      "B": "a/2b",
+      "C": "b/a",
+      "D": "1/2a",
+      "E": "b/2"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 24 April (book: Ch.7 No.9)"
+  },
+  {
+    "day": 55,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Similarity",
+    "question": "In right triangle ABC (∠B = 90°), point E lies on AB and ED ⊥ AC. AE = 5, AD = 3 and BC = 10. Find DC.",
+    "options": {
+      "A": "12.5",
+      "B": "11",
+      "C": "8",
+      "D": "10",
+      "E": "9.5"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 30 April (book: Ch.20 No.12)"
+  },
+  {
+    "day": 55,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Triangles",
+    "question": "Segments AD and BC intersect. ∠A = \\beta, ∠B = 70°, ∠C = 30° and ∠D = \\alpha. Find \\alpha - \\beta.",
+    "options": {
+      "A": "40°",
+      "B": "50°",
+      "C": "60°",
+      "D": "70°",
+      "E": "80°"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 23 April (book: Ch.17 No.16)"
+  },
+  {
+    "day": 56,
+    "n": 1,
+    "exam": "SAT",
+    "topic": "Linear equations (infinite solutions)",
+    "question": "For what value of k does the equation 2(x + 3) = 2x + k have infinitely many solutions?",
+    "options": {
+      "A": "6",
+      "B": "0",
+      "C": "3",
+      "D": "12"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 56,
+    "n": 2,
+    "exam": "SAT",
+    "topic": "Functions",
+    "question": "The function h is defined by h(x) = 3x - 1. If h(a) = 14, what is the value of a?",
+    "options": {
+      "A": "13",
+      "B": "41",
+      "C": "4",
+      "D": "5"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 56,
+    "n": 3,
+    "exam": "SAT",
+    "topic": "Polygons",
+    "question": "What is the sum of the interior angles of an octagon (8 sides)?",
+    "options": {
+      "A": "720°",
+      "B": "900°",
+      "C": "1440°",
+      "D": "1080°"
+    },
+    "correct": "D",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 56,
+    "n": 4,
+    "exam": "SAT",
+    "topic": "Statistics (range)",
+    "question": "What is the range of the data set 7, 15, 3, 22, 11 ?",
+    "options": {
+      "A": "15",
+      "B": "22",
+      "C": "19",
+      "D": "11"
+    },
+    "correct": "C",
+    "desmos_used": false,
+    "source": "Original DigiMath question, Digital SAT style"
+  },
+  {
+    "day": 56,
+    "n": 5,
+    "exam": "DİM",
+    "topic": "Rational fractions",
+    "question": "If a/b = c/d = e/f = 3, find the value of (ac + ae + ce)/(bd + bf + df).",
+    "options": {
+      "A": "9",
+      "B": "3",
+      "C": "27",
+      "D": "1",
+      "E": "6"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2021 · 16 June (book: Ch.7 No.4)"
+  },
+  {
+    "day": 56,
+    "n": 6,
+    "exam": "DİM",
+    "topic": "Equations",
+    "question": "For which value of b is the value of 2b + 12 twice the value of 3b - 15?",
+    "options": {
+      "A": "10.5",
+      "B": "11",
+      "C": "11.5",
+      "D": "12",
+      "E": "12.5"
+    },
+    "correct": "A",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2023 · 16 April (book: Ch.9 No.26)"
+  },
+  {
+    "day": 56,
+    "n": 7,
+    "exam": "DİM",
+    "topic": "Square",
+    "question": "The area of square ABCD is 144 cm². Points E \\in AB and F \\in CD are such that AE = CF and EF = 15 cm. Find AE.",
+    "options": {
+      "A": "3.5 cm",
+      "B": "1.5 cm",
+      "C": "2.6 cm",
+      "D": "4.6 cm",
+      "E": "1.2 cm"
+    },
+    "correct": "B",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 17 April (book: Ch.18 No.16)"
+  },
+  {
+    "day": 56,
+    "n": 8,
+    "exam": "DİM",
+    "topic": "Triangles",
+    "question": "In the figure, AB = BC, BH is the altitude (it bisects AC), and ∠HBC = 55°. Find \\alpha.",
+    "options": {
+      "A": "30°",
+      "B": "45°",
+      "C": "55°",
+      "D": "65°",
+      "E": "70°"
+    },
+    "correct": "E",
+    "desmos_used": false,
+    "source": "DİM 9th-grade exam 2022 · 1 May (book: Ch.17 No.20)"
+  }
+]

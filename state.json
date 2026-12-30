@@ -1,15 +1,6 @@
 {
-  "day": 44,
-  "done": [
-    "am1",
-    "am2",
-    "am3",
-    "am4",
-    "am5",
-    "am6",
-    "am7",
-    "am8"
-  ],
+  "day": 45,
+  "done": [],
   "log": [
     "day 1 completed 2026-11-11",
     "day 2 completed 2026-11-12",
@@ -53,7 +44,8 @@
     "day 40 completed 2026-12-25",
     "day 41 completed 2026-12-27",
     "day 42 completed 2026-12-28",
-    "day 43 completed 2026-12-29"
+    "day 43 completed 2026-12-29",
+    "day 44 completed 2026-12-30"
   ],
   "warned_at_day": 40
 }
